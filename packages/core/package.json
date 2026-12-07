@@ -1,0 +1,58 @@
+{
+  "name": "@tapetown-audio/patchbay-craft",
+  "version": "1.0.0",
+  "description": "Zero-dependency declarative Patchbays as Code (.patchbay.json) engine: 1:1 millimeter-calibrated printable 19-inch rack SVG strips, normalled signal-flow diagrams, DB25 AES59 pinout cards, and CSV import/export.",
+  "author": {
+    "name": "Tapetown Studio (Rasmus Bredvig & Gustav Scheel)",
+    "url": "https://www.tapetownstudio.com/"
+  },
+  "contributors": [
+    {
+      "name": "Rasmus Bredvig",
+      "url": "https://www.tapetownstudio.com/rasmus-bredvig"
+    },
+    {
+      "name": "Gustav Scheel",
+      "url": "https://www.tapetownstudio.com/gustav-scheel"
+    }
+  ],
+  "homepage": "https://patchbay.tapetownstudio.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Tapetown-Audio/patchbay-craft.git",
+    "directory": "packages/core"
+  },
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": [
+    "src/"
+  ],
+  "scripts": {
+    "test": "node --test test/patchbay-craft.test.js"
+  },
+  "keywords": [
+    "audio",
+    "patchbay",
+    "patchcad",
+    "studio",
+    "19-inch-rack",
+    "trs",
+    "tt-bantam",
+    "db25",
+    "aes59",
+    "tascam",
+    "svg",
+    "signal-flow",
+    "normaling",
+    "mixing",
+    "mastering"
+  ],
+  "license": "MIT"
+}

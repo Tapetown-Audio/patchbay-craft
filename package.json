@@ -1,0 +1,12 @@
+{
+  "name": "patchbay-craft",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Declarative Patchbays as Code (.patchbay.json) -> 1:1 millimeter-calibrated printable 19-inch rack label strips, normalled signal-flow SVG diagrams, and DB25 AES59 pinout reference (@tapetown-audio/patchbay-craft) by Tapetown Studio.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test packages/core/test/patchbay-craft.test.js",
+    "build": "node site/build.mjs",
+    "dev": "node site/build.mjs && python3 -m http.server 8793 --directory site/public"
+  }
+}
