@@ -637,3 +637,10 @@ code {
     padding: 0 !important;
   }
 }
+
+/* Phones: no sideways page scroll */
+@media screen and (max-width: 640px) {
+  .bay-tabs { flex-wrap: wrap; }
+  .tab-btn { white-space: normal; }
+  .field, .field label, .select-input { min-width: 0; max-width: 100%; }
+}

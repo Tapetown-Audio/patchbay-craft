@@ -1,5 +1,7 @@
 # patchbay-craft (Patchbay Craft)
 
+Patchbay Craft makes label strips for 19-inch patchbays, sized in millimetres for 48-point TRS and 96-point TT (Bantam) bays, and prints them at full size on A4 or Letter. Use it at [patchbay.tapetownstudio.com](https://patchbay.tapetownstudio.com/).
+
 Open-source MIT alternative to PatchCAD: declarative **Patchbays as Code** (`.patchbay.json`) -> **1:1 millimeter-calibrated printable 19" rack patchbay label strips (SVG + browser Print-to-PDF)** and **auto-generated normalled signal-flow diagrams (SVG)**, running 100% locally in the browser with zero uploads and zero accounts.
 
 Live web workbench: [https://patchbay.tapetownstudio.com/](https://patchbay.tapetownstudio.com/)
